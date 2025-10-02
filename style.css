@@ -1,0 +1,52 @@
+ body {
+      background-color: lightblue;  
+      font-family:  Arial Narrow;, ; 
+      margin-top: 15px;
+    }
+
+   
+    header {
+      background-color: navy;  
+      color: lightblue;
+      padding: 10px;
+    }
+
+    
+    header img {
+      width: 500px;
+      vertical-align: middle;  
+      margin-right: 20px;      
+    }
+
+    
+    nav {
+      display: inline-block;  
+    }
+
+    nav a {
+      color: 9DBECF
+;           
+      text-decoration: none;  
+      margin: 0 15px;         
+      font-size: 20px;
+    }
+
+    
+    nav a:hover {
+      color: blue;         
+    }
+
+   
+    main {
+      margin: 1500px;           
+      font-family: Lucida Bright;  
+    }
+
+   
+    footer {
+      background-color: skyblue; 
+      color:blue;
+      text-align: center;
+      padding: 100px;
+      margin-top: 20px;
+    }
